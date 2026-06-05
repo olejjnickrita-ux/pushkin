@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Семь дверей Пушкина</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="top-panel">
+      <div>
+        <p class="eyebrow">литературная игра</p>
+        <h1>Семь дверей Пушкина</h1>
+        <p class="lead">Автор @margo_uchit</p>
+      </div>
+      <div class="top-actions">
+        <button id="soundToggleBtn" class="sound-btn" type="button">Звук: вкл.</button>
+        <button id="resetBtn" class="reset-btn">Начать заново</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <aside class="hero-card">
+        <div class="quote-box" id="quoteBox">«И долго буду тем любезен я народу…»</div>
+        <img src="assets/pushkin.png" alt="Александр Сергеевич Пушкин" class="hero" />
+      </aside>
+
+      <section class="doors-area" aria-label="Двери с периодами жизни Пушкина">
+        <div class="doors-grid" id="doorsGrid"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal hidden" id="questionModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="close-btn" id="closeModal" aria-label="Закрыть">×</button>
+      <div class="modal-head">
+        <p class="door-label" id="periodLabel"></p>
+        <div class="progress-text" id="progressText"></div>
+      </div>
+      <h2 id="questionText"></h2>
+      <div id="questionImages" class="question-images hidden"></div>
+      <div class="answers" id="answers"></div>
+      <div class="feedback hidden" id="feedback"></div>
+      <button class="next-btn hidden" id="nextQuestionBtn">Дальше</button>
+    </div>
+  </div>
+
+  <div class="finish-screen hidden" id="finishScreen">
+    <div class="finish-card">
+      <h2>Все двери открыты</h2>
+      <p>Игрок прошёл все периоды жизни Пушкина.</p>
+      <button id="finishResetBtn">Пройти ещё раз</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
